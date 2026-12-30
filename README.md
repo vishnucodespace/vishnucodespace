@@ -9,6 +9,7 @@ I build web applications and prototypes with a focus on clear interfaces, useful
 | Project | Overview | Technologies |
 | --- | --- | --- |
 | [Wildography](https://github.com/vishnucodespace/wildographyfinal) | Wildlife-focused social platform with authentication, profiles, posts and notifications. | React, Node.js, Express, MongoDB |
+| [Bumblebee](https://github.com/SIH-26172/Edge-Device) | Team speech-AI project; contributed the live ASR server for streaming ESP32 audio and producing partial and final transcriptions. | Python, whisper.cpp, WebSocket, ESP32 |
 | [Two Seats, One Screen](https://github.com/vishnucodespace/watchingproblem) | Real-time shared viewing experience with synchronized playback, room codes, and chat. | JavaScript, Node.js, Socket.IO |
 | [StudySync](https://github.com/vishnucodespace/studysync) | Student collaboration platform with groups, events, resources, and messaging. | React, Express, MongoDB |
 | [Deepam Financial Services](https://github.com/vishnucodespace/dfsproject) | Responsive financial-services website built with Next.js. | TypeScript, React, Next.js |
